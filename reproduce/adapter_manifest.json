@@ -1,0 +1,113 @@
+{
+  "moge2": [
+    {
+      "file": "7scenes_lora.pt",
+      "sha256": "a98d07599a4172c77284d86e09dd322530a322ef2e62d923c90788ae37f0df58",
+      "adapt_sequence": "chess/seq-03"
+    },
+    {
+      "file": "DIODE_lora.pt",
+      "sha256": "3fc1488607fd58290b8d9b76c38a1449f24959db57f1ca2a273335e9456a1455",
+      "adapt_sequence": "val/indoors/scene_00019/scan_00183"
+    },
+    {
+      "file": "ETH3D_lora.pt",
+      "sha256": "8666b9f4a2d3b620c7336ce4ac8239b1f5d0090366fcdc3be0e8fa43bc28d901",
+      "adapt_sequence": "courtyard"
+    },
+    {
+      "file": "HAMMER_lora.pt",
+      "sha256": "c8a984079dc7f18bbb4f4204d0f559157c5de5d97b577de3d577c19311b26226",
+      "adapt_sequence": "scene10_traj1_1"
+    },
+    {
+      "file": "KITTI_09_26_lora.pt",
+      "sha256": "60457fae50f1d29a13d3bb8690a74de24f3a74e0daf7ec8211abe6a8ace3a730",
+      "adapt_sequence": "2011_09_26_drive_0002/image_02"
+    },
+    {
+      "file": "Metropolis_lora.pt",
+      "sha256": "b5093d61ed9b587078a5a0c3d9eb7a0cd319a6baa1c78e445a07917476683213",
+      "adapt_sequence": "1SfYViOJXhHmuIl06RbwQa"
+    },
+    {
+      "file": "ScanNet_v2_lora.pt",
+      "sha256": "34aa8c026cffab703e19a3ed882b35c703ffb9f860361d7ccbb68c9e86bde0a2",
+      "adapt_sequence": "scene0707_00/color"
+    }
+  ],
+  "unidepthv2": [
+    {
+      "file": "7scenes_lora.pt",
+      "sha256": "5bab41ec198c1d1d9578bf8f33c69d0dc66802afc3784eb389222fd567ce3aa2",
+      "adapt_sequence": "chess/seq-03"
+    },
+    {
+      "file": "DIODE_lora.pt",
+      "sha256": "b8df7d778b8ea109105192380081638ade17607b6ae0df524abb36f7bebda389",
+      "adapt_sequence": "val/indoors/scene_00019/scan_00183"
+    },
+    {
+      "file": "ETH3D_lora.pt",
+      "sha256": "c52ba7eb63b16df87640a3dc6cd94a40025a3e1243c2315acd3e67e66fd24ffa",
+      "adapt_sequence": "courtyard"
+    },
+    {
+      "file": "HAMMER_lora.pt",
+      "sha256": "b9adf0c36c2ae87f2baed4bbb937625811bb532fd1cc22f73f1c2c932c250ea2",
+      "adapt_sequence": "scene10_traj1_1"
+    },
+    {
+      "file": "KITTI_09_26_lora.pt",
+      "sha256": "a368dacc1dc57eb2673924df47e9b174a6ecc6d4d3aa0905f2cabdf244d83919",
+      "adapt_sequence": "2011_09_26_drive_0002/image_02"
+    },
+    {
+      "file": "Metropolis_lora.pt",
+      "sha256": "176b69487d46bca6243c3c6c24ead41646afacedef8bee8bf85dd6c9c31aabe1",
+      "adapt_sequence": "1SfYViOJXhHmuIl06RbwQa"
+    },
+    {
+      "file": "ScanNet_v2_lora.pt",
+      "sha256": "c85b92e3e9a1f8705a54296c21eb5c539a548ccb353e6f9e3847745c1d4d3f2f",
+      "adapt_sequence": "scene0707_00/color"
+    }
+  ],
+  "mapanything": [
+    {
+      "file": "7scenes_lora.pt",
+      "sha256": "4ab02681234b78ebaac1638eb8152e8d1c7987339b0a8475ca98370e8124ad07",
+      "adapt_sequence": "chess/seq-03"
+    },
+    {
+      "file": "DIODE_lora.pt",
+      "sha256": "162faff989d3b5d21c8ae20840d750392c290fc2d59e90fae42c2d4a810193b5",
+      "adapt_sequence": "val/indoors/scene_00019/scan_00183"
+    },
+    {
+      "file": "ETH3D_lora.pt",
+      "sha256": "425cca5bce025170599e8c6868f3454889b394be12e96b13ae02bf21b271ae6f",
+      "adapt_sequence": "courtyard"
+    },
+    {
+      "file": "HAMMER_lora.pt",
+      "sha256": "fe65f3cee8997fd7ca569d94c2f264d3bf5d8f94df7508e1f523a8f825bd2a17",
+      "adapt_sequence": "scene10_traj1_1"
+    },
+    {
+      "file": "KITTI_09_26_lora.pt",
+      "sha256": "4f0461f1d9b2062095a4b0b2c43bfa996e27d0a4f9b5bf18c553af7c70ff04e9",
+      "adapt_sequence": "2011_09_26_drive_0002/image_02"
+    },
+    {
+      "file": "Metropolis_lora.pt",
+      "sha256": "d7aab908b99e92d935d7de5b0bc16ff8e6ed30e7628b64e7768b41b021a4da64",
+      "adapt_sequence": "1SfYViOJXhHmuIl06RbwQa"
+    },
+    {
+      "file": "ScanNet_v2_lora.pt",
+      "sha256": "83e0dd1e21c4a9c9b98b17b42d8099570cb9ab52918ad341757a45ea53681b17",
+      "adapt_sequence": "scene0707_00/color"
+    }
+  ]
+}

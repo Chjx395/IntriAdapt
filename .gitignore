@@ -1,0 +1,15 @@
+.local/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+third_party/
+checkpoints/
+outputs/
+/data/
+*.pt
+*.pth
+*.safetensors
+.env
+!adapters/**/*.pt

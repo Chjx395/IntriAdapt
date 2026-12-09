@@ -1,0 +1,75 @@
+{
+  "description": "Appendix Table XI: three backbones, known-intrinsics baselines and IntriAdapt.",
+  "adaptation": {
+    "steps": 20,
+    "learning_rate": 3e-05,
+    "frame_percent": 50,
+    "batch_size": 4,
+    "rank": 16,
+    "alpha": 32,
+    "seed": 42
+  },
+  "adapt_pool_size": 5,
+  "adapt_sequence_index": 0,
+  "datasets": {
+    "7scenes": {
+      "root": "7scenes",
+      "width": 640,
+      "height": 480,
+      "depth_unit": 1,
+      "split": "reproduce/splits/7scenes.txt",
+      "sequence_count": 18
+    },
+    "ScanNet_v2": {
+      "root": "ScanNet",
+      "width": 640,
+      "height": 480,
+      "depth_unit": 1,
+      "split": "reproduce/splits/ScanNet_v2.txt",
+      "sequence_count": 52
+    },
+    "Metropolis": {
+      "root": "Metropolis",
+      "width": 1024,
+      "height": 1024,
+      "depth_unit": 1,
+      "split": "reproduce/splits/Metropolis.txt",
+      "sequence_count": 35
+    },
+    "KITTI_09_26": {
+      "root": "KITTI",
+      "width": 750,
+      "height": 375,
+      "depth_unit": 1,
+      "split": "reproduce/splits/KITTI_09_26.txt",
+      "sequence_count": 21
+    },
+    "ETH3D": {
+      "root": "ETH3D",
+      "width": 2048,
+      "height": 1365,
+      "depth_unit": 1,
+      "split": "reproduce/splits/ETH3D.txt",
+      "sequence_count": 12
+    },
+    "DIODE": {
+      "root": "DIODE",
+      "width": 1024,
+      "height": 768,
+      "depth_unit": 1,
+      "split": "reproduce/splits/DIODE.txt",
+      "sequence_count": 20
+    },
+    "HAMMER": {
+      "root": "HAMMER",
+      "width": 1664,
+      "height": 832,
+      "depth_unit": 1,
+      "split": "reproduce/splits/HAMMER.txt",
+      "sequence_count": 29
+    }
+  },
+  "split_protocol": "Table XI: fixed camera-consistent splits; ScanNet running-mean camera group (52 sequences), ETH3D processed-camera filter (404 frames).",
+  "split_manifest": "reproduce/splits/manifest.json",
+  "check_processed_intrinsics": true
+}

@@ -1,0 +1,14 @@
+{
+  "UniDepth": {
+    "url": "https://github.com/lpiccinelli-eth/UniDepth.git",
+    "commit": "8d8cfe4c7ee15297099983607febf0d4f32eb3d6",
+    "directory": "third_party/UniDepth",
+    "license": "CC-BY-NC-4.0"
+  },
+  "MapAnything": {
+    "url": "https://github.com/facebookresearch/map-anything.git",
+    "commit": "3d10cf7a3016fc0f9bb13a071ee66c47b10be0d9",
+    "directory": "third_party/map-anything",
+    "license": "Apache-2.0 (code; consult upstream model licenses)"
+  }
+}

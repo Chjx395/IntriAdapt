@@ -1,0 +1,75 @@
+\fitdetailtable{%
+\begin{tabular}{l|cc|cc|cc|cc|cc|cc|cc|cc}
+\toprule
+\multirow{2}{*}{Method} & \multicolumn{2}{c|}{7-Scenes} & \multicolumn{2}{c|}{ScanNet} & \multicolumn{2}{c|}{ETH3D} & \multicolumn{2}{c|}{KITTI} & \multicolumn{2}{c|}{Metropolis} & \multicolumn{2}{c|}{DIODE} & \multicolumn{2}{c|}{HAMMER} & \multicolumn{2}{c}{Avg.} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}\cmidrule(lr){12-13}\cmidrule(lr){14-15}\cmidrule(lr){16-17}
+ & Rel$\downarrow$ & $\delta^{1.03}\!\uparrow$ & Rel$\downarrow$ & $\delta^{1.03}\!\uparrow$ & Rel$\downarrow$ & $\delta^{1.03}\!\uparrow$ & Rel$\downarrow$ & $\delta^{1.03}\!\uparrow$ & Rel$\downarrow$ & $\delta^{1.03}\!\uparrow$ & Rel$\downarrow$ & $\delta^{1.03}\!\uparrow$ & Rel$\downarrow$ & $\delta^{1.03}\!\uparrow$ & Rel$\downarrow$ & $\delta^{1.03}\!\uparrow$ \\
+\midrule
+\multicolumn{17}{c}{\textit{Point map (scale-invariant)}} \\
+\midrule
+MapAnything$^{*}$ & 6.78 & 34.29 & 4.96 & 38.04 & \textbf{15.02} & 48.36 & \textbf{5.42} & 48.72 & 16.25 & 29.03 & 6.42 & 62.40 & 5.50 & 21.65 & 8.62 & 40.36 \\
+MapAnything$^{*}$ (Ours) & \textbf{6.57} & \textbf{38.90} & \textbf{4.83} & \textbf{42.01} & 15.70 & \textbf{48.48} & 6.54 & \textbf{51.30} & \textbf{14.38} & \textbf{29.94} & \textbf{6.36} & \textbf{62.75} & \textbf{5.09} & \textbf{30.17} & \textbf{8.50} & \textbf{43.36} \\
+\midrule
+UniDepthV2$^{*}$ & \textbf{6.27} & \textbf{54.21} & 3.74 & 69.00 & \textbf{3.60} & 66.66 & 4.45 & 59.51 & 27.65 & 16.87 & \textbf{6.08} & \textbf{66.67} & 3.51 & \textbf{63.04} & 7.90 & \textbf{56.57} \\
+UniDepthV2$^{*}$ (Ours) & 6.32 & 53.26 & \textbf{3.71} & \textbf{69.79} & 3.64 & \textbf{67.09} & \textbf{4.41} & \textbf{59.88} & \textbf{23.87} & \textbf{18.04} & 6.70 & 62.54 & \textbf{3.50} & 62.68 & \textbf{7.45} & 56.18 \\
+\midrule
+MoGe2$^{*}$ & 6.75 & 47.78 & 5.37 & 59.53 & \textbf{3.79} & \textbf{62.46} & 7.94 & 27.83 & 17.27 & 9.21 & 6.34 & 59.96 & 4.31 & 50.90 & 7.39 & 45.38 \\
+MoGe2$^{*}$ (Ours) & \textbf{6.48} & \textbf{52.79} & \textbf{5.16} & \textbf{61.04} & 3.81 & 62.26 & \textbf{4.77} & \textbf{55.77} & \textbf{14.90} & \textbf{20.33} & \textbf{5.75} & \textbf{65.11} & \textbf{4.00} & \textbf{55.16} & \textbf{6.41} & \textbf{53.21} \\
+\midrule
+\multicolumn{17}{c}{\textit{Point map (affine-invariant)}} \\
+\midrule
+MapAnything$^{*}$ & 5.94 & \textbf{52.36} & 3.60 & 66.00 & \textbf{11.03} & \textbf{47.00} & \textbf{5.05} & 52.01 & 15.55 & 29.33 & 5.80 & 63.02 & \textbf{3.39} & \textbf{60.44} & 7.20 & 52.88 \\
+MapAnything$^{*}$ (Ours) & \textbf{5.91} & 51.95 & \textbf{3.54} & \textbf{67.15} & 11.28 & 46.76 & 5.57 & \textbf{53.25} & \textbf{14.06} & \textbf{30.13} & \textbf{5.70} & \textbf{63.23} & 3.40 & 60.17 & \textbf{7.07} & \textbf{53.23} \\
+\midrule
+UniDepthV2$^{*}$ & \textbf{6.10} & \textbf{56.25} & \textbf{3.31} & 72.21 & \textbf{3.19} & \textbf{68.92} & 4.26 & 62.29 & 27.00 & 13.85 & \textbf{5.43} & \textbf{67.10} & 3.07 & \textbf{67.50} & 7.48 & \textbf{58.30} \\
+UniDepthV2$^{*}$ (Ours) & 6.15 & 55.18 & \textbf{3.31} & \textbf{72.67} & 3.22 & 68.88 & \textbf{4.25} & \textbf{62.35} & \textbf{23.77} & \textbf{16.29} & 6.01 & 62.21 & \textbf{3.06} & 67.35 & \textbf{7.11} & 57.85 \\
+\midrule
+MoGe2$^{*}$ & 6.63 & 49.27 & 5.13 & 60.78 & \textbf{3.61} & \textbf{62.39} & 6.60 & 31.82 & 16.70 & 15.73 & 5.30 & 60.29 & 4.17 & 53.00 & 6.88 & 47.61 \\
+MoGe2$^{*}$ (Ours) & \textbf{6.41} & \textbf{53.43} & \textbf{4.93} & \textbf{61.90} & 3.62 & 62.11 & \textbf{4.42} & \textbf{58.39} & \textbf{14.47} & \textbf{24.52} & \textbf{4.81} & \textbf{64.83} & \textbf{3.86} & \textbf{56.82} & \textbf{6.07} & \textbf{54.57} \\
+\midrule
+\multicolumn{17}{c}{\textit{Point map (metric)}} \\
+\midrule
+MapAnything$^{*}$ & \textbf{28.20} & \textbf{0.78} & 20.16 & 6.17 & 176.03 & \textbf{6.26} & \textbf{7.36} & 29.02 & 25.55 & 20.44 & 9.93 & 24.49 & 42.89 & 1.35 & 44.30 & 12.64 \\
+MapAnything$^{*}$ (Ours) & 30.49 & 0.56 & \textbf{17.53} & \textbf{6.90} & \textbf{157.33} & 5.04 & 8.53 & \textbf{35.46} & \textbf{15.84} & \textbf{21.84} & \textbf{9.78} & \textbf{24.52} & \textbf{41.73} & \textbf{2.72} & \textbf{40.18} & \textbf{13.86} \\
+\midrule
+UniDepthV2$^{*}$ & 7.35 & 36.80 & \textbf{4.35} & \textbf{57.34} & 10.77 & 18.76 & \textbf{5.13} & \textbf{52.67} & 25.64 & \textbf{20.15} & \textbf{14.35} & \textbf{33.94} & 12.74 & 12.57 & 11.48 & \textbf{33.18} \\
+UniDepthV2$^{*}$ (Ours) & \textbf{7.16} & \textbf{38.96} & 4.38 & 56.92 & \textbf{9.83} & \textbf{19.69} & 5.16 & 51.94 & \textbf{22.48} & 15.94 & 15.11 & 26.87 & \textbf{11.14} & \textbf{20.08} & \textbf{10.75} & 32.92 \\
+\midrule
+MoGe2$^{*}$ & 8.29 & 27.03 & 6.33 & 44.20 & \textbf{5.90} & 33.96 & 7.61 & 29.62 & 17.47 & 11.37 & 7.50 & 36.30 & 9.97 & 28.00 & 9.01 & 30.07 \\
+MoGe2$^{*}$ (Ours) & \textbf{7.79} & \textbf{36.66} & \textbf{6.16} & \textbf{44.68} & \textbf{5.90} & \textbf{34.14} & \textbf{5.29} & \textbf{49.96} & \textbf{15.51} & \textbf{17.52} & \textbf{7.20} & \textbf{38.10} & \textbf{9.20} & \textbf{36.67} & \textbf{8.15} & \textbf{36.82} \\
+\midrule
+\multicolumn{17}{c}{\textit{Depth (scale-invariant)}} \\
+\midrule
+MapAnything$^{*}$ & 5.85 & \textbf{53.52} & 3.74 & 64.42 & \textbf{14.89} & \textbf{49.39} & \textbf{5.21} & \textbf{52.08} & 16.14 & 29.97 & 6.29 & 63.22 & \textbf{3.38} & \textbf{60.97} & \textbf{7.93} & 53.37 \\
+MapAnything$^{*}$ (Ours) & \textbf{5.84} & 52.90 & \textbf{3.68} & \textbf{65.55} & 15.52 & \textbf{49.39} & 6.49 & 51.94 & \textbf{14.29} & \textbf{30.88} & \textbf{6.25} & \textbf{63.49} & 3.40 & 60.44 & \textbf{7.93} & \textbf{53.51} \\
+\midrule
+UniDepthV2$^{*}$ & \textbf{6.13} & \textbf{55.48} & 3.54 & 70.16 & \textbf{3.14} & 69.76 & 4.41 & 59.67 & 26.84 & 20.33 & \textbf{6.08} & \textbf{66.66} & \textbf{3.15} & \textbf{66.19} & 7.61 & \textbf{58.32} \\
+UniDepthV2$^{*}$ (Ours) & 6.17 & 54.56 & \textbf{3.51} & \textbf{71.02} & 3.16 & \textbf{70.30} & \textbf{4.37} & \textbf{60.04} & \textbf{23.06} & \textbf{21.80} & 6.70 & 62.45 & 3.16 & 65.98 & \textbf{7.16} & 58.02 \\
+\midrule
+MoGe2$^{*}$ & 6.49 & 51.08 & 5.27 & 61.58 & \textbf{3.66} & \textbf{63.29} & 8.08 & 29.78 & 15.32 & 31.20 & 6.13 & 63.98 & 4.11 & 55.84 & 7.01 & 50.96 \\
+MoGe2$^{*}$ (Ours) & \textbf{6.41} & \textbf{53.12} & \textbf{5.09} & \textbf{62.47} & 3.67 & 63.24 & \textbf{4.76} & \textbf{55.93} & \textbf{14.10} & \textbf{31.80} & \textbf{5.63} & \textbf{66.25} & \textbf{3.96} & \textbf{56.64} & \textbf{6.23} & \textbf{55.63} \\
+\midrule
+\multicolumn{17}{c}{\textit{Depth (affine-invariant)}} \\
+\midrule
+MapAnything$^{*}$ & 5.62 & \textbf{57.84} & 2.93 & 73.89 & \textbf{7.84} & \textbf{55.35} & \textbf{4.78} & 54.68 & 15.04 & 32.40 & 4.96 & 71.25 & \textbf{2.62} & \textbf{73.03} & 6.26 & 59.78 \\
+MapAnything$^{*}$ (Ours) & \textbf{5.61} & 57.32 & \textbf{2.88} & \textbf{75.07} & 8.02 & 55.25 & 5.20 & \textbf{55.00} & \textbf{13.67} & \textbf{33.39} & \textbf{4.80} & \textbf{71.33} & \textbf{2.62} & 72.41 & \textbf{6.12} & \textbf{59.97} \\
+\midrule
+UniDepthV2$^{*}$ & \textbf{5.82} & \textbf{59.25} & \textbf{2.66} & \textbf{79.76} & 2.68 & 76.13 & \textbf{4.08} & \textbf{64.22} & 26.75 & 17.35 & \textbf{4.31} & \textbf{74.63} & 2.32 & 76.19 & 6.94 & 63.93 \\
+UniDepthV2$^{*}$ (Ours) & 5.86 & 58.76 & 2.67 & 79.60 & \textbf{2.67} & \textbf{76.56} & \textbf{4.08} & 64.06 & \textbf{23.59} & \textbf{19.53} & 4.52 & 72.81 & \textbf{2.31} & \textbf{76.24} & \textbf{6.53} & \textbf{63.94} \\
+\midrule
+MoGe2$^{*}$ & \textbf{5.96} & 59.12 & 4.26 & 68.34 & \textbf{2.66} & \textbf{74.32} & 3.85 & 63.85 & 14.72 & 33.71 & \textbf{3.40} & \textbf{76.00} & \textbf{2.78} & \textbf{71.99} & 5.38 & 63.90 \\
+MoGe2$^{*}$ (Ours) & 5.97 & \textbf{59.13} & \textbf{4.11} & \textbf{69.11} & 2.67 & 74.15 & \textbf{3.83} & \textbf{64.12} & \textbf{13.58} & \textbf{34.25} & 3.42 & 75.54 & 2.79 & 71.57 & \textbf{5.20} & \textbf{63.98} \\
+\midrule
+\multicolumn{17}{c}{\textit{Depth (metric)}} \\
+\midrule
+MapAnything$^{*}$ & \textbf{63.43} & \textbf{0.40} & 42.84 & 2.79 & 189.30 & \textbf{2.49} & 12.36 & 11.99 & 26.69 & 16.98 & 20.55 & 11.02 & 94.30 & 0.71 & 64.21 & 6.63 \\
+MapAnything$^{*}$ (Ours) & 69.06 & 0.38 & \textbf{37.07} & \textbf{2.98} & \textbf{171.01} & 2.19 & \textbf{11.73} & \textbf{20.78} & \textbf{16.73} & \textbf{18.48} & \textbf{20.38} & \textbf{11.49} & \textbf{92.74} & \textbf{1.78} & \textbf{59.82} & \textbf{8.30} \\
+\midrule
+UniDepthV2$^{*}$ & 9.84 & 23.22 & \textbf{7.04} & \textbf{30.44} & 18.33 & \textbf{11.87} & \textbf{6.10} & \textbf{39.03} & 26.15 & \textbf{18.39} & \textbf{42.21} & \textbf{13.06} & 30.21 & 4.72 & 19.98 & \textbf{20.10} \\
+UniDepthV2$^{*}$ (Ours) & \textbf{9.36} & \textbf{26.78} & 7.17 & 29.08 & \textbf{16.72} & 11.67 & 6.26 & 36.82 & \textbf{23.77} & 13.72 & 46.10 & 9.84 & \textbf{25.77} & \textbf{11.75} & \textbf{19.31} & 19.95 \\
+\midrule
+MoGe2$^{*}$ & 12.13 & 18.37 & 9.28 & 27.96 & 9.15 & 24.93 & 8.83 & 26.44 & 17.59 & 17.85 & 14.75 & 13.69 & 21.10 & 16.14 & 13.26 & 20.77 \\
+MoGe2$^{*}$ (Ours) & \textbf{10.83} & \textbf{24.06} & \textbf{9.11} & \textbf{28.09} & \textbf{9.07} & \textbf{25.50} & \textbf{6.47} & \textbf{34.32} & \textbf{16.02} & \textbf{18.67} & \textbf{13.68} & \textbf{15.07} & \textbf{18.72} & \textbf{26.45} & \textbf{11.99} & \textbf{24.60} \\
+\bottomrule
+\end{tabular}
+}

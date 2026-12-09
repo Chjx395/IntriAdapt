@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "intriadapt"
+version = "0.1.0"
+description = "Intrinsic-guided adaptation for MoGe2, UniDepthV2 and MapAnything"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.4", "torchvision", "numpy", "scipy", "pillow", "opencv-python",
+  "click", "tqdm", "huggingface_hub", "peft", "einops", "matplotlib", "trimesh",
+  "utils3d @ git+https://github.com/EasternJournalist/utils3d.git@3fab839f0be9931dac7c8488eb0e1600c236e183",
+  "pipeline @ git+https://github.com/EasternJournalist/pipeline.git@866f059d2a05cde05e4a52211ec5051fd5f276d6"
+]
+
+[project.scripts]
+intriadapt = "intriadapt.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["intriadapt*", "moge*", "baselines*"]

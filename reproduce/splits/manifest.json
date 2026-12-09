@@ -1,0 +1,37 @@
+{
+  "7scenes": {
+    "sha256": "171f6b64d5042cdb2327b3dba4823c9268cca6929a07cff792de38194b472d9d",
+    "sequence_count": 18,
+    "frame_count": 1800
+  },
+  "ScanNet_v2": {
+    "sha256": "76274c6ad30b19d087dfca81076684f9f2e222eec02389238cf1147c256efffa",
+    "sequence_count": 52,
+    "frame_count": 5200
+  },
+  "Metropolis": {
+    "sha256": "b46339f162a7f3747ddba10b5b43c76c56f466202965dced338824f168bcae3e",
+    "sequence_count": 35,
+    "frame_count": 3332
+  },
+  "KITTI_09_26": {
+    "sha256": "22dd209e376bf542156bac8655258e62ff6d6370164970760b2841e33781584d",
+    "sequence_count": 21,
+    "frame_count": 487
+  },
+  "ETH3D": {
+    "sha256": "c4ec47494c843e0ba48b003fd713fd938015f3b0c5af8f5ea331404e85f63aad",
+    "sequence_count": 12,
+    "frame_count": 404
+  },
+  "DIODE": {
+    "sha256": "8616f01a27f9c4328bc758a1844c6154ad630a6570becc334a5b10cae0f27996",
+    "sequence_count": 20,
+    "frame_count": 771
+  },
+  "HAMMER": {
+    "sha256": "ce179da33cfbc0d37871a1adea5d7a25a4babc5684b2d4c3786177bef24281b0",
+    "sequence_count": 29,
+    "frame_count": 775
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "moge2": {"repo_id": "Ruicheng/moge-2-vitl-normal", "revision": "cb0e8bbd6b1e243589717c78e750b1ba4c093acf", "filename": "model.pt", "recorded_sha256": "280741fd09bc3f403ccff9967784c2a391b52d2c0742ae3efdb21d9f90cc1a01"},
+  "unidepthv2": {"repo_id": "lpiccinelli/unidepth-v2-vitl14", "revision": "52b349b514bd8b47642f67ac78cb7b5dc5c51dd9", "files": ["config.json", "model.safetensors"]},
+  "mapanything": {"repo_id": "facebook/map-anything", "revision": "a1d87e9086706fb9974f3be5a3e3a0ca5401c5aa", "files": ["config.json", "model.safetensors"]}
+}
